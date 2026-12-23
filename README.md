@@ -60,25 +60,27 @@ A web-platform project concept focused on helping users discover seminar and con
 - Focus: web application development, event discovery, and role-based user workflows.
 - Project work: [SISC repository](https://github.com/mofaqihardiansyah/SISC)
 
-### 04 — Pearl Quest
-A 2D top-down action-adventure and puzzle game concept about marine plastic pollution.
+### 04 — PhishLens: Phishing Detection
 
-- Focus: game design, environmental storytelling, puzzle mechanics, and educational gameplay.
-- Role: game concept and design documentation.
+A web application for checking potential phishing attempts in URLs, emails, and text messages. It classifies results as Safe, Suspicious, or Phishing, with risk scores, triggered indicators, and recommended actions.
 
-## 📊 GitHub Overview
+- Focus: phishing detection, machine learning, URL and message analysis, and application security.
+- Repository: [UAS-URL-Checker — PhishLens](https://github.com/Sheva13/UAS-URL-Checker)
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Jeffrey's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeffrey-06-creator&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-  <br />
-  <img width="70%" src="https://streak-stats.demolab.com?user=Jeffrey-06-creator&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
 
-## 📈 Contribution Activity
+## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jeffrey-06-creator&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed&icon_color=4682B4" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Jeffrey-06-creator&layout=compact&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed" alt="Top Languages" />
+  <br /><br />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://ghchart.rshah.org/6366f1/Jeffrey-06-creator" alt="GitHub contribution graph" width="90%" />
+  <br /><br />
+  <img src="https://img.shields.io/github/followers/Jeffrey-06-creator?style=for-the-badge&logo=github&color=5BA9E6&labelColor=000000" alt="GitHub followers" />
+  <br /><br />
+  <i>Still learning, always building.</i>
 </div>
 
 ---
