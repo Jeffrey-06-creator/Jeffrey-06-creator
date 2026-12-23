@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jeffrey Sugiarto — Informatics Engineering</title>
+  <desc id="desc">Dark navy and electric blue developer profile banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0A1D38"/><stop offset="1" stop-color="#06101F"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#36C5FF"/><stop offset="1" stop-color="#4169FF"/></linearGradient>
+    <radialGradient id="orb"><stop offset="0" stop-color="#176BFF" stop-opacity=".34"/><stop offset="1" stop-color="#176BFF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <circle cx="1000" cy="60" r="310" fill="url(#orb)"/>
+  <circle cx="1110" cy="320" r="210" fill="url(#orb)"/>
+  <g fill="none" stroke="#4EA5FF" stroke-opacity=".16">
+    <path d="M0 280 280 0M80 360 440 0M770 360 1130 0M930 360 1200 90"/>
+    <path d="M0 72H1200M0 288H1200" stroke-dasharray="3 12"/>
+  </g>
+  <rect x="72" y="66" width="5" height="228" rx="3" fill="url(#glow)"/>
+  <text x="108" y="130" fill="#77C9FF" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">INFORMATICS ENGINEERING STUDENT</text>
+  <text x="104" y="207" fill="#F4F8FF" font-family="Segoe UI,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="-2">JEFFREY SUGIARTO</text>
+  <text x="108" y="252" fill="#B7C8DF" font-family="Segoe UI,Arial,sans-serif" font-size="22">Building thoughtful software, one project at a time.</text>
+  <g transform="translate(910 126)" fill="none" stroke="url(#glow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m0 30 34-30 34 30-34 30z" opacity=".85"/>
+    <path d="m34 0 34 30-34 30" opacity=".55"/>
+    <path d="m68 30 34-30 34 30-34 30z" opacity=".35"/>
+    <path d="m-18 96 18-16 18 16-18 16z" opacity=".35"/>
+  </g>
+  <text x="108" y="320" fill="#6E91B8" font-family="Consolas,monospace" font-size="13" letter-spacing="2">FULL-STACK DEVELOPMENT  •  APPLIED AI  •  CREATIVE TECHNOLOGY</text>
+</svg>
