@@ -1,54 +1,94 @@
+<!-- Profile README for Jeffrey-06-creator -->
+
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=3000&pause=10000&color=87CEEB&center=true&vCenter=true&width=500&lines=I'm+Jeffrey" alt="Typing SVG"/>
-  <br>
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=30&text=Informatics%20Engineering%20Student%20%C2%B7%20Software%20Developer%20%C2%B7%20Web%20Developer&fontSize=18&fontColor=4682B4" alt="Profile Subtitle"/>
-  <br><br>
-  <a href="https://www.linkedin.com/in/jeffrey-sugiarto-27a166392/"><img src="https://img.shields.io/badge/LinkedIn-5BA9E6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/jeffreyy.06?lqvp=MWhrNWF2OGphNGQyaw=="><img src="https://img.shields.io/badge/Instagram-87CEEB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Jeffrey-06-creator&label=Profile%20views&color=4682B4&style=flat-square" alt="Profile Views"/>
+  <img src="assets/profile-header.svg" alt="Jeffrey Sugiarto — Informatics Engineering Student" width="100%" />
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=55C7FF&center=true&vCenter=true&width=650&lines=Informatics+Engineering+Student;Full-Stack+%26+Web+Application+Developer;Exploring+Applied+AI+%26+Creative+Technology;Open+to+Internship+Opportunities" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <a href="https://github.com/Jeffrey-06-creator"><img src="https://img.shields.io/badge/GitHub-Jeffrey--06--creator-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.polines.ac.id/"><img src="https://img.shields.io/badge/Politeknik_Negeri_Semarang-Student-0B5CAB?style=for-the-badge" alt="Politeknik Negeri Semarang" /></a>
+    <img src="https://img.shields.io/badge/Status-Open_to_Internship-16A34A?style=for-the-badge" alt="Open to internship" />
+  </p>
 </div>
 
-## About Me
-I'm an Informatics Engineering student at Politeknik Negeri Semarang. I enjoy learning new technologies and building practical software solutions, especially in full-stack development, web applications, and applied artificial intelligence. I like approaching problems systematically, exploring ideas through projects, and continuously improving my engineering skills. I'm also currently open to internship opportunities and collaborative tech projects.
+---
 
-## Tech Stack
+## 👋 About Me
+
+Hi! I'm **Jeffrey Sugiarto**, an Informatics Engineering student at **Politeknik Negeri Semarang, Indonesia**.
+
+I enjoy turning ideas into practical digital products. My interests span **full-stack development, web applications, software engineering, applied AI, and game development**. I like exploring unfamiliar technologies, solving problems systematically, and collaborating on projects where I can keep learning while contributing meaningful work.
+
+- 🎓 Currently studying Informatics Engineering at Politeknik Negeri Semarang.
+- 💻 Interested in building useful, maintainable web and software applications.
+- 🤖 Exploring machine learning, deep learning, and LLM-based applications.
+- 🎮 Also interested in game development and creative technology.
+- 🚀 **Currently open to internship opportunities and collaborative tech projects.**
+
+> I believe good software comes from curiosity, thoughtful engineering, and consistent improvement.
+
+## 🧰 Tech Stack
+
+*Technologies and tools I have used across coursework and projects.*
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php,dart,html,css,react,nextjs,tailwind,flutter,laravel,mysql,mongodb,docker,git,github,vscode&perline=9" alt="Technology stack" />
+</p>
+
+## 🚀 Featured Projects
+
+A selection of academic and personal project work.
+
+### 01 — Cryptocurrency Market Direction Analysis
+Research project exploring machine learning, deep learning, and LLM-based approaches for cryptocurrency market direction analysis using historical market data and technical indicators.
+
+- Focus: time-series classification, model evaluation, explainability, and grounded LLM analysis.
+- Repository: [Tugas_Akhir](https://github.com/Sheva13/Tugas_Akhir)
+
+### 02 — Dental Clinic Management Application
+A dental clinic application developed with Flutter and Laravel, connecting a mobile interface to a backend service.
+
+- Focus: mobile application development, REST API integration, authentication, and user-facing workflows.
+- Repository: [klinikgigi](https://github.com/wikadprly/klinikgigi)
+
+### 03 — Seminar & Conference Platform
+A web-platform project concept focused on helping users discover seminar and conference information, while supporting organizers in publishing event information.
+
+- Focus: web application development, event discovery, and role-based user workflows.
+- Project work: [SISC repository](https://github.com/mofaqihardiansyah/SISC)
+
+### 04 — Pearl Quest
+A 2D top-down action-adventure and puzzle game concept about marine plastic pollution.
+
+- Focus: game design, environmental storytelling, puzzle mechanics, and educational gameplay.
+- Role: game concept and design documentation.
+
+## 📊 GitHub Overview
+
 <div align="center">
-  <p><b>Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,php,dart,html,css&theme=light" alt="Programming Languages"/>
-  <br><br>
-  <p><b>Frameworks & Libraries</b></p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,laravel,flutter,tailwind&theme=light" alt="Frameworks and Libraries"/>
-  <br><br>
-  <p><b>Database & Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,vscode,jupyter&theme=light" alt="Database and Tools"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Jeffrey's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeffrey-06-creator&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
+  <br />
+  <img width="70%" src="https://streak-stats.demolab.com?user=Jeffrey-06-creator&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
-## GitHub Stats
+## 📈 Contribution Activity
+
 <div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed&icon_color=4682B4" alt="GitHub Stats" />
-  <br><br>
-  <p><b>My Programming Languages</b></p>
-  <img src="https://img.shields.io/badge/TypeScript-42.51%25-3178C6?style=flat-square&labelColor=0d1b2a" alt="TypeScript 42.51%" />
-  <img src="https://img.shields.io/badge/Python-24.48%25-3572A5?style=flat-square&labelColor=0d1b2a" alt="Python 24.48%" />
-  <img src="https://img.shields.io/badge/Dart-15.14%25-00B4AB?style=flat-square&labelColor=0d1b2a" alt="Dart 15.14%" />
-  <img src="https://img.shields.io/badge/Jupyter%20Notebook-13.86%25-DA5B0B?style=flat-square&labelColor=0d1b2a" alt="Jupyter Notebook 13.86%" />
-  <img src="https://img.shields.io/badge/CSS-2.41%25-563D7C?style=flat-square&labelColor=0d1b2a" alt="CSS 2.41%" />
-  <img src="https://img.shields.io/badge/SQL-0.75%25-E38C00?style=flat-square&labelColor=0d1b2a" alt="SQL 0.75%" />
-  <img src="https://img.shields.io/badge/Shell-0.38%25-89E051?style=flat-square&labelColor=0d1b2a" alt="Shell 0.38%" />
-  <img src="https://img.shields.io/badge/PowerShell-0.34%25-5391FE?style=flat-square&labelColor=0d1b2a" alt="PowerShell 0.34%" />
-  <img src="https://img.shields.io/badge/HTML-0.10%25-E34F26?style=flat-square&labelColor=0d1b2a" alt="HTML 0.10%" />
-  <img src="https://img.shields.io/badge/JavaScript-0.02%25-F1E05A?style=flat-square&labelColor=0d1b2a" alt="JavaScript 0.02%" />
-  <br><br>
-  <img src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jeffrey-06-creator&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution activity graph" />
+</div>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/6366f1/Jeffrey-06-creator" alt="Contribution graph" width="90%" />
-</p>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Jeffrey-06-creator?style=for-the-badge&logo=github&color=5BA9E6&labelColor=000000" alt="GitHub followers"/>
-</p>
-  <br><br>
-  <i>Still learning, always building.</i>
+<div align="center">
+  <h3>Let's build something meaningful.</h3>
+  <p>Interested in internships, software development, or creative tech collaborations?</p>
+  <a href="https://github.com/Jeffrey-06-creator">
+    <img src="https://img.shields.io/badge/Explore_My_GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
+  </a>
+  <br /><br />
+  <sub>Designed with curiosity and a little bit of blue. ✦</sub>
 </div>
