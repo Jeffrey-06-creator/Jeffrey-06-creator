@@ -26,8 +26,19 @@ I'm an Informatics Engineering student at Politeknik Negeri Semarang. I enjoy le
 
 ## GitHub Stats
 <div align="center">
-  <img height="170" src="assets/stats.svg" alt="GitHub Stats" />
-  <img height="170" src="assets/langs.svg" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed&icon_color=4682B4" alt="GitHub Stats" />
+  <br><br>
+  <p><b>My Programming Languages</b></p>
+  <img src="https://img.shields.io/badge/TypeScript-42.51%25-3178C6?style=flat-square&labelColor=0d1b2a" alt="TypeScript 42.51%" />
+  <img src="https://img.shields.io/badge/Python-24.48%25-3572A5?style=flat-square&labelColor=0d1b2a" alt="Python 24.48%" />
+  <img src="https://img.shields.io/badge/Dart-15.14%25-00B4AB?style=flat-square&labelColor=0d1b2a" alt="Dart 15.14%" />
+  <img src="https://img.shields.io/badge/Jupyter%20Notebook-13.86%25-DA5B0B?style=flat-square&labelColor=0d1b2a" alt="Jupyter Notebook 13.86%" />
+  <img src="https://img.shields.io/badge/CSS-2.41%25-563D7C?style=flat-square&labelColor=0d1b2a" alt="CSS 2.41%" />
+  <img src="https://img.shields.io/badge/SQL-0.75%25-E38C00?style=flat-square&labelColor=0d1b2a" alt="SQL 0.75%" />
+  <img src="https://img.shields.io/badge/Shell-0.38%25-89E051?style=flat-square&labelColor=0d1b2a" alt="Shell 0.38%" />
+  <img src="https://img.shields.io/badge/PowerShell-0.34%25-5391FE?style=flat-square&labelColor=0d1b2a" alt="PowerShell 0.34%" />
+  <img src="https://img.shields.io/badge/HTML-0.10%25-E34F26?style=flat-square&labelColor=0d1b2a" alt="HTML 0.10%" />
+  <img src="https://img.shields.io/badge/JavaScript-0.02%25-F1E05A?style=flat-square&labelColor=0d1b2a" alt="JavaScript 0.02%" />
   <br><br>
   <img src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
 
