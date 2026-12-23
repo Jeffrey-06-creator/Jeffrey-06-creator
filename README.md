@@ -73,13 +73,20 @@ A web application for checking potential phishing attempts in URLs, emails, and 
 <div align="center">
   <img width="49%" height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed&icon_color=4682B4" alt="GitHub Stats" />
   <img width="49%" height="170" src="assets/project-language-stats.svg" alt="Project Language Distribution across all selected repositories" />
-  <br /><br />
-  <img width="90%" src="assets/project-overview-stats.svg" alt="My GitHub Statistics across all accessible repositories" />
-  <br /><br />
-  <img width="90%" src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://ghchart.rshah.org/6366f1/Jeffrey-06-creator" alt="GitHub contribution graph" width="90%" />
-  <br /><br />
-  <img src="https://img.shields.io/github/followers/Jeffrey-06-creator?style=for-the-badge&logo=github&color=5B" alt="GitHub followers" />
 </div>
 
+<p align="center">
+  <img width="100%" src="assets/project-overview-stats.svg" alt="My GitHub Statistics across all accessible repositories" />
+</p>
+
+<p align="center">
+  <img width="90%" src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6366f1/Jeffrey-06-creator" alt="GitHub contribution graph" width="90%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Jeffrey-06-creator?style=for-the-badge&logo=github&color=5B" alt="GitHub followers" />
+</p>
