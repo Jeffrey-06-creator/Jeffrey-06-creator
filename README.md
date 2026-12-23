@@ -83,14 +83,3 @@ A web application for checking potential phishing attempts in URLs, emails, and 
   <i>Still learning, always building.</i>
 </div>
 
----
-
-<div align="center">
-  <h3>Let's build something meaningful.</h3>
-  <p>Interested in internships, software development, or creative tech collaborations?</p>
-  <a href="https://github.com/Jeffrey-06-creator">
-    <img src="https://img.shields.io/badge/Explore_My_GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
-  </a>
-  <br /><br />
-  <sub>Designed with curiosity and a little bit of blue. ✦</sub>
-</div>
