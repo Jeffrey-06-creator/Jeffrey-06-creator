@@ -72,7 +72,21 @@ A web application for checking potential phishing attempts in URLs, emails, and 
 
 <div align="center">
   <img width="49%" height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed&icon_color=4682B4" alt="GitHub Stats" />
-  <img width="49%" height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Jeffrey-06-creator&layout=compact&langs_count=8&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed" alt="Top Languages" />
+  <table align="center" width="49%" height="170">
+    <tr><th colspan="4">Languages &amp; Markup</th></tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></td>
+      <td align="center"><sub>Used in projects</sub></td>
+    </tr>
+  </table>
   <br /><br />
   <img width="90%" src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
   <br /><br />
