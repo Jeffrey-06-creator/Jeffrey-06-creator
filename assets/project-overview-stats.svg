@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub Project Statistics</title>
-  <desc id="desc">Aggregated overview of five selected project repositories: three public, two private, ten detected languages, and approximately 4.38 megabytes of analyzed source code.</desc>
+  <title id="title">My GitHub Statistics</title>
+  <desc id="desc">Aggregated GitHub activity across all eight accessible repositories: one star, 39 commits, seven pull requests, zero issues, and contributions to six repositories.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#10243a"/>
@@ -13,35 +13,40 @@
   </defs>
   <rect width="900" height="300" rx="18" fill="url(#bg)"/>
   <rect x="28" y="26" width="5" height="30" rx="2.5" fill="url(#accent)"/>
-  <text x="50" y="49" fill="#87ceeb" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.2">MY GITHUB PROJECT STATISTICS</text>
-  <text x="50" y="75" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Aggregated overview of all 5 selected project repositories</text>
+  <text x="50" y="49" fill="#87ceeb" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.2">MY GITHUB STATISTICS</text>
+  <text x="50" y="75" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Aggregated activity across all 8 accessible repositories</text>
 
-  <g transform="translate(30 105)">
-    <rect width="198" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
-    <text x="18" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">TRACKED PROJECTS</text>
-    <text x="18" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">05</text>
-    <rect x="18" y="94" width="54" height="3" rx="1.5" fill="#55c7ff"/>
+  <g transform="translate(24 105)">
+    <rect width="160" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
+    <text x="16" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="11">TOTAL STARS</text>
+    <text x="16" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">01</text>
+    <rect x="16" y="94" width="48" height="3" rx="1.5" fill="#55c7ff"/>
   </g>
-  <g transform="translate(246 105)">
-    <rect width="198" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
-    <text x="18" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">PUBLIC REPOSITORIES</text>
-    <text x="18" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">03</text>
-    <rect x="18" y="94" width="54" height="3" rx="1.5" fill="#55c7ff"/>
+  <g transform="translate(202 105)">
+    <rect width="160" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
+    <text x="16" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="11">TOTAL COMMITS</text>
+    <text x="16" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">39</text>
+    <rect x="16" y="94" width="48" height="3" rx="1.5" fill="#55c7ff"/>
   </g>
-  <g transform="translate(462 105)">
-    <rect width="198" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
-    <text x="18" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">PRIVATE REPOSITORIES</text>
-    <text x="18" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">02</text>
-    <rect x="18" y="94" width="54" height="3" rx="1.5" fill="#55c7ff"/>
+  <g transform="translate(380 105)">
+    <rect width="160" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
+    <text x="16" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="11">TOTAL PRs</text>
+    <text x="16" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">07</text>
+    <rect x="16" y="94" width="48" height="3" rx="1.5" fill="#55c7ff"/>
   </g>
-  <g transform="translate(678 105)">
-    <rect width="192" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
-    <text x="18" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">LANGUAGES DETECTED</text>
-    <text x="18" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">10</text>
-    <rect x="18" y="94" width="54" height="3" rx="1.5" fill="#55c7ff"/>
+  <g transform="translate(558 105)">
+    <rect width="160" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
+    <text x="16" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="11">TOTAL ISSUES</text>
+    <text x="16" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">00</text>
+    <rect x="16" y="94" width="48" height="3" rx="1.5" fill="#55c7ff"/>
   </g>
-  <text x="32" y="254" fill="#87ceeb" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">4.38 MB</text>
-  <text x="103" y="254" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="12">analyzed first-party source code</text>
-  <text x="868" y="254" text-anchor="end" fill="#6f879e" font-family="Segoe UI, Arial, sans-serif" font-size="11">PROJECT-LEVEL SNAPSHOT</text>
-  <text x="32" y="279" fill="#71869b" font-family="Segoe UI, Arial, sans-serif" font-size="10">Includes selected repositories across multiple GitHub accounts; excludes dependencies, generated files, datasets and binary assets.</text>
+  <g transform="translate(736 105)">
+    <rect width="140" height="112" rx="12" fill="#142b42" stroke="#24445f"/>
+    <text x="14" y="31" fill="#9fb3c8" font-family="Segoe UI, Arial, sans-serif" font-size="10">CONTRIBUTED TO</text>
+    <text x="14" y="82" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="43" font-weight="700">06</text>
+    <rect x="14" y="94" width="48" height="3" rx="1.5" fill="#55c7ff"/>
+  </g>
+  <text x="32" y="254" fill="#87ceeb" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">8 REPOSITORIES INCLUDED</text>
+  <text x="868" y="254" text-anchor="end" fill="#6f879e" font-family="Segoe UI, Arial, sans-serif" font-size="11">PROJECT-WIDE SNAPSHOT</text>
+  <text x="32" y="279" fill="#71869b" font-family="Segoe UI, Arial, sans-serif" font-size="10">Counts are based on activity by Jeffrey-06-creator across repositories accessible to the connected GitHub account.</text>
 </svg>
