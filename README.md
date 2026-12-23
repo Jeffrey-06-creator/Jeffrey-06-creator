@@ -1,15 +1,16 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=3000&pause=10000&color=87CEEB&center=true&vCenter=true&width=650&lines=I'm+Jeffrey" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=30&duration=3000&pause=10000&color=87CEEB&center=true&vCenter=true&width=500&lines=I'm+Jeffrey" alt="Typing SVG"/>
   <br>
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=30&text=Informatics%20Engineering%20Student%20%C2%B7%20Software%20Developer%20%C2%B7%20Web%20Developer&fontSize=18&fontColor=4682B4" alt="Profile Subtitle"/>
   <br><br>
-  <a href="https://github.com/Jeffrey-06-creator"><img src="https://img.shields.io/badge/GitHub-Jeffrey--06--creator-5BA9E6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/USERNAME_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-5BA9E6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/USERNAME_INSTAGRAM/"><img src="https://img.shields.io/badge/Instagram-87CEEB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=Jeffrey-06-creator&label=Profile%20views&color=4682B4&style=flat-square" alt="Profile Views"/>
 </div>
 
 ## About Me
-I'm an Informatics Engineering student at **Politeknik Negeri Semarang, Indonesia**. I enjoy learning new technologies and building practical software solutions, especially in full-stack development, web applications, and applied artificial intelligence. I like approaching problems systematically, exploring ideas through projects, and continuously improving my engineering skills. I'm also currently open to internship opportunities and collaborative tech projects.
+I'm an Informatics Engineering student at Politeknik Negeri Semarang. I enjoy learning new technologies and building practical software solutions, especially in full-stack development, web applications, and applied artificial intelligence. I like approaching problems systematically, exploring ideas through projects, and continuously improving my engineering skills. I'm also currently open to internship opportunities and collaborative tech projects.
 
 ## Tech Stack
 <div align="center">
