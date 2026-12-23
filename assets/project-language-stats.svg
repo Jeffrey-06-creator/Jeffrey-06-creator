@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="250" viewBox="0 0 720 250" role="img" aria-labelledby="title desc">
+  <title id="title">Project Language Distribution</title>
+  <desc id="desc">Language distribution calculated from source file sizes across all selected project repositories.</desc>
+  <rect width="720" height="250" rx="12" fill="#0d1b2a"/>
+  <text x="30" y="30" fill="#87CEEB" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700">PROJECT LANGUAGE DISTRIBUTION</text>
+  <text x="30" y="48" fill="#9fb2c5" font-family="Segoe UI,Arial,sans-serif" font-size="10">Combined source-code footprint across selected projects</text>
+  <clipPath id="barClip"><rect x="30" y="65" width="660" height="16" rx="8"/></clipPath>
+  <g clip-path="url(#barClip)">
+    <rect x="30.00" y="65" width="280.57" height="16" fill="#3178C6"/>
+    <rect x="310.57" y="65" width="161.57" height="16" fill="#3572A5"/>
+    <rect x="472.13" y="65" width="99.92" height="16" fill="#00B4AB"/>
+    <rect x="572.06" y="65" width="91.48" height="16" fill="#DA5B0B"/>
+    <rect x="663.53" y="65" width="15.91" height="16" fill="#563D7C"/>
+    <rect x="679.44" y="65" width="4.95" height="16" fill="#E38C00"/>
+    <rect x="684.39" y="65" width="2.51" height="16" fill="#89E051"/>
+    <rect x="686.90" y="65" width="2.24" height="16" fill="#5391FE"/>
+    <rect x="689.14" y="65" width="0.66" height="16" fill="#E34F26"/>
+    <rect x="689.80" y="65" width="0.50" height="16" fill="#F1E05A"/>
+  </g>
+  <g>
+      <circle cx="32" cy="108" r="5" fill="#3178C6"/>
+      <text x="46" y="112" class="label">TypeScript</text>
+      <text x="347" y="112" class="value" text-anchor="end">42.51%</text>
+    </g>
+    <g>
+      <circle cx="32" cy="135" r="5" fill="#3572A5"/>
+      <text x="46" y="139" class="label">Python</text>
+      <text x="347" y="139" class="value" text-anchor="end">24.48%</text>
+    </g>
+    <g>
+      <circle cx="32" cy="162" r="5" fill="#00B4AB"/>
+      <text x="46" y="166" class="label">Dart</text>
+      <text x="347" y="166" class="value" text-anchor="end">15.14%</text>
+    </g>
+    <g>
+      <circle cx="32" cy="189" r="5" fill="#DA5B0B"/>
+      <text x="46" y="193" class="label">Jupyter Notebook</text>
+      <text x="347" y="193" class="value" text-anchor="end">13.86%</text>
+    </g>
+    <g>
+      <circle cx="32" cy="216" r="5" fill="#563D7C"/>
+      <text x="46" y="220" class="label">CSS</text>
+      <text x="347" y="220" class="value" text-anchor="end">2.41%</text>
+    </g>
+    <g>
+      <circle cx="382" cy="108" r="5" fill="#E38C00"/>
+      <text x="396" y="112" class="label">SQL</text>
+      <text x="697" y="112" class="value" text-anchor="end">0.75%</text>
+    </g>
+    <g>
+      <circle cx="382" cy="135" r="5" fill="#89E051"/>
+      <text x="396" y="139" class="label">Shell</text>
+      <text x="697" y="139" class="value" text-anchor="end">0.38%</text>
+    </g>
+    <g>
+      <circle cx="382" cy="162" r="5" fill="#5391FE"/>
+      <text x="396" y="166" class="label">PowerShell</text>
+      <text x="697" y="166" class="value" text-anchor="end">0.34%</text>
+    </g>
+    <g>
+      <circle cx="382" cy="189" r="5" fill="#E34F26"/>
+      <text x="396" y="193" class="label">HTML</text>
+      <text x="697" y="193" class="value" text-anchor="end">0.10%</text>
+    </g>
+    <g>
+      <circle cx="382" cy="216" r="5" fill="#F1E05A"/>
+      <text x="396" y="220" class="label">JavaScript</text>
+      <text x="697" y="220" class="value" text-anchor="end">0.02%</text>
+    </g>
+  <text x="690" y="238" text-anchor="end" fill="#6f879e" font-family="Segoe UI,Arial,sans-serif" font-size="9">Calculated from repository source-file sizes</text>
+</svg>
