@@ -3,8 +3,8 @@
   <br>
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=30&text=Informatics%20Engineering%20Student%20%C2%B7%20Software%20Developer%20%C2%B7%20Web%20Developer&fontSize=18&fontColor=4682B4" alt="Profile Subtitle"/>
   <br><br>
-  <a href="https://www.linkedin.com/in/USERNAME_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-5BA9E6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/USERNAME_INSTAGRAM/"><img src="https://img.shields.io/badge/Instagram-87CEEB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.linkedin.com/in/jeffrey-sugiarto-27a166392/"><img src="https://img.shields.io/badge/LinkedIn-5BA9E6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/jeffreyy.06?lqvp=MWhrNWF2OGphNGQyaw=="><img src="https://img.shields.io/badge/Instagram-87CEEB?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <br><br>
   <img src="https://komarev.com/ghpvc/?username=Jeffrey-06-creator&label=Profile%20views&color=4682B4&style=flat-square" alt="Profile Views"/>
 </div>
@@ -26,8 +26,8 @@ I'm an Informatics Engineering student at Politeknik Negeri Semarang. I enjoy le
 
 ## GitHub Stats
 <div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jeffrey-06-creator&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed&icon_color=4682B4" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Jeffrey-06-creator&layout=compact&hide_border=true&bg_color=0d1b2a&title_color=87CEEB&text_color=e0e6ed" alt="Top Languages" />
+  <img height="170" src="assets/stats.svg" alt="GitHub Stats" />
+  <img height="170" src="assets/langs.svg" alt="Top Languages" />
   <br><br>
   <img src="https://streak-stats.demolab.com/?user=Jeffrey-06-creator&hide_border=true&background=0d1b2a&ring=87CEEB&fire=4682B4&currStreakLabel=87CEEB&currStreakNum=e0e6ed&sideNums=e0e6ed&sideLabels=87CEEB&dates=8aa0b5" alt="GitHub Streak" />
 
